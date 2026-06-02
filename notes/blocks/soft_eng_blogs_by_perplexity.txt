@@ -1,0 +1,32 @@
+Backend, Engineering & System Design
+Meta Engineering Blog - https://engineering.fb.com/
+Stripe Engineering Blog - https://stripe.com/blog
+AWS News Blog - https://aws.amazon.com/blogs/aws/
+Uber Engineering Blog - https://eng.uber.com/
+Netflix Tech Blog - https://netflixtechblog.com/
+Quastor Blog - https://blog.quastor.org/
+GitHub Engineering Blog - https://github.blog/
+DoorDash Engineering Blog - https://doordash.engineering/
+Dropbox Tech Blog - https://dropbox.tech/
+Booking.com Tech Blog - https://blog.booking.com/
+High Scalability - http://highscalability.com/
+Google Research Blog - https://ai.googleblog.com/
+Slack Engineering Blog - https://slack.engineering/
+Atlassian Developer Blog - https://developer.atlassian.com/blog/
+Asana Engineering Blog - https://blog.asana.com/category/eng/
+
+Web Development & Frontend
+Smashing Magazine - https://www.smashingmagazine.com/
+CSS-Tricks - https://css-tricks.com/
+Web.dev (Google) - https://web.dev/
+LogRocket Blog - https://blog.logrocket.com/
+Mozilla Hacks - https://hacks.mozilla.org/
+Canva Engineering Blog - https://engineering.canva.com/
+Dev.to - https://dev.to/
+
+Networking & Deep-Dive Technical Content
+Cloudflare Blog - https://blog.cloudflare.com/
+Arpit Bhayani - https://arpitbhayani.me/
+Low Level Learning - https://lowlevellearning.com/
+Jepsen - https://jepsen.io/
+Ben Eater (YouTube) - https://www.youtube.com/@BenEater

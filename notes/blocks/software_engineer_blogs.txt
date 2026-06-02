@@ -6,6 +6,7 @@ LeetCode Discuss: https://leetcode.com/discuss
 AlgoExpert Blog: https://www.algoexpert.io/questions
 TopCoder Tutorials: https://www.topcoder.com/thrive
 HackerEarth Blog: https://www.hackerearth.com/blog
+takeuforward : https://takeuforward.org/blogs/basics
 
 Networking:
 Cisco Blogs: https://blogs.cisco.com
